@@ -1,0 +1,33 @@
+name: semafor_mobile
+description: "A mobile controller for Raspberry Pi Scoreboard."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.13.1
+
+# KONFIGURACIJA ZA IKONU (Mora biti skroz uz lijevu ivicu)
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  # DODAVANJE ASSETS-A (Slike koju koristiš za logo)
+  assets:
+    - assets/logo.png
